@@ -2,31 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1793356573000,
-  "newestTs": 1795895155000,
-  "pages": 14,
+  "oldestTs": 1793449363500,
+  "newestTs": 1795970659500,
+  "pages": 15,
   "events": [
-    {
-      "producer": "cafe",
-      "round": 1,
-      "block": 411330993,
-      "ts": 1793356573000,
-      "postId": 9573
-    },
-    {
-      "producer": "cafe",
-      "round": 1,
-      "block": 411332995,
-      "ts": 1793357581000,
-      "postId": 9575
-    },
-    {
-      "producer": "cafe",
-      "round": 2,
-      "block": 411333233,
-      "ts": 1793357706000,
-      "postId": 9576
-    },
     {
       "producer": "protonnz",
       "round": 1,
@@ -1216,6 +1195,34 @@
       "block": 416405780,
       "ts": 1795895155000,
       "postId": 9847
+    },
+    {
+      "producer": "protonmadrid",
+      "round": 1,
+      "block": 416544595,
+      "ts": 1795964568500,
+      "postId": 9849
+    },
+    {
+      "producer": "protonmadrid",
+      "round": 2,
+      "block": 416544835,
+      "ts": 1795964694500,
+      "postId": 9850
+    },
+    {
+      "producer": "alvosec",
+      "round": 1,
+      "block": 416556762,
+      "ts": 1795970658000,
+      "postId": 9854
+    },
+    {
+      "producer": "alvosec",
+      "round": 2,
+      "block": 416556765,
+      "ts": 1795970659500,
+      "postId": 9855
     }
   ]
 }
