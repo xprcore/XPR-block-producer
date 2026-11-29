@@ -2,17 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1793325109000,
+  "oldestTs": 1793346870500,
   "newestTs": 1795895155000,
   "pages": 15,
   "events": [
-    {
-      "producer": "eosusa",
-      "round": 1,
-      "block": 411268093,
-      "ts": 1793325109000,
-      "postId": 9567
-    },
     {
       "producer": "cafe",
       "round": 1,
