@@ -3,7 +3,7 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1793547763000,
-  "newestTs": 1795992474000,
+  "newestTs": 1796117136500,
   "pages": 14,
   "events": [
     {
@@ -1209,6 +1209,20 @@
       "block": 416600394,
       "ts": 1795992474000,
       "postId": 9857
+    },
+    {
+      "producer": "totalproton",
+      "round": 1,
+      "block": 416834456,
+      "ts": 1796109505000,
+      "postId": 9861
+    },
+    {
+      "producer": "eosusa",
+      "round": 1,
+      "block": 416849707,
+      "ts": 1796117136500,
+      "postId": 9863
     }
   ]
 }
