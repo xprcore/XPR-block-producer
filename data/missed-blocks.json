@@ -2,45 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1793718744000,
-  "newestTs": 1796244025000,
-  "pages": 18,
+  "oldestTs": 1793884597000,
+  "newestTs": 1796292660500,
+  "pages": 17,
   "events": [
-    {
-      "producer": "protonmadrid",
-      "round": 1,
-      "block": 412055209,
-      "ts": 1793718744000,
-      "postId": 9604
-    },
-    {
-      "producer": "protonmadrid",
-      "round": 2,
-      "block": 412055451,
-      "ts": 1793718871000,
-      "postId": 9605
-    },
-    {
-      "producer": "protonuk",
-      "round": 1,
-      "block": 412083699,
-      "ts": 1793732995000,
-      "postId": 9609
-    },
-    {
-      "producer": "eosusa",
-      "round": 1,
-      "block": 412114117,
-      "ts": 1793748210000,
-      "postId": 9611
-    },
-    {
-      "producer": "eosusa",
-      "round": 2,
-      "block": 412114359,
-      "ts": 1793748337000,
-      "postId": 9612
-    },
     {
       "producer": "totalproton",
       "round": 1,
@@ -1706,6 +1671,20 @@
       "block": 417102591,
       "ts": 1796244025000,
       "postId": 9940
+    },
+    {
+      "producer": "eosusa",
+      "round": 1,
+      "block": 417199344,
+      "ts": 1796292409000,
+      "postId": 9944
+    },
+    {
+      "producer": "eosusa",
+      "round": 1,
+      "block": 417199835,
+      "ts": 1796292660500,
+      "postId": 9946
     }
   ]
 }
