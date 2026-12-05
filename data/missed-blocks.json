@@ -3,8 +3,8 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1793884597000,
-  "newestTs": 1796422345000,
-  "pages": 28,
+  "newestTs": 1796441874000,
+  "pages": 29,
   "events": [
     {
       "producer": "totalproton",
@@ -3162,6 +3162,34 @@
       "block": 417456661,
       "ts": 1796422345000,
       "postId": 10166
+    },
+    {
+      "producer": "saltant",
+      "round": 1,
+      "block": 417494929,
+      "ts": 1796441496000,
+      "postId": 10168
+    },
+    {
+      "producer": "saltant",
+      "round": 2,
+      "block": 417495172,
+      "ts": 1796441623500,
+      "postId": 10169
+    },
+    {
+      "producer": "saltant",
+      "round": 3,
+      "block": 417495409,
+      "ts": 1796441748000,
+      "postId": 10170
+    },
+    {
+      "producer": "saltant",
+      "round": 4,
+      "block": 417495649,
+      "ts": 1796441874000,
+      "postId": 10171
     }
   ]
 }
