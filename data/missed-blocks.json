@@ -3,7 +3,7 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1794054498000,
-  "newestTs": 1796441874000,
+  "newestTs": 1796506980500,
   "pages": 28,
   "events": [
     {
@@ -3155,6 +3155,34 @@
       "block": 417495649,
       "ts": 1796441874000,
       "postId": 10171
+    },
+    {
+      "producer": "eosrio",
+      "round": 1,
+      "block": 417625076,
+      "ts": 1796506603000,
+      "postId": 10175
+    },
+    {
+      "producer": "eosrio",
+      "round": 2,
+      "block": 417625315,
+      "ts": 1796506728500,
+      "postId": 10176
+    },
+    {
+      "producer": "eosrio",
+      "round": 3,
+      "block": 417625557,
+      "ts": 1796506855500,
+      "postId": 10177
+    },
+    {
+      "producer": "eosrio",
+      "round": 4,
+      "block": 417625795,
+      "ts": 1796506980500,
+      "postId": 10178
     }
   ]
 }
