@@ -2,101 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1794054498000,
+  "oldestTs": 1794142536500,
   "newestTs": 1796621802500,
-  "pages": 30,
+  "pages": 29,
   "events": [
-    {
-      "producer": "cerebroai",
-      "round": 1,
-      "block": 412726613,
-      "ts": 1794054498000,
-      "postId": 9624
-    },
-    {
-      "producer": "madblocks",
-      "round": 1,
-      "block": 412727136,
-      "ts": 1794054774500,
-      "postId": 9626
-    },
-    {
-      "producer": "madblocks",
-      "round": 2,
-      "block": 412727378,
-      "ts": 1794054901500,
-      "postId": 9627
-    },
-    {
-      "producer": "cerebroai",
-      "round": 1,
-      "block": 412749725,
-      "ts": 1794066090500,
-      "postId": 9629
-    },
-    {
-      "producer": "eosusa",
-      "round": 1,
-      "block": 412790820,
-      "ts": 1794086648000,
-      "postId": 9631
-    },
-    {
-      "producer": "eosusa",
-      "round": 2,
-      "block": 412791056,
-      "ts": 1794086772000,
-      "postId": 9632
-    },
-    {
-      "producer": "eosusa",
-      "round": 3,
-      "block": 412791298,
-      "ts": 1794086899000,
-      "postId": 9633
-    },
-    {
-      "producer": "eosusa",
-      "round": 4,
-      "block": 412791537,
-      "ts": 1794087024500,
-      "postId": 9634
-    },
-    {
-      "producer": "eosusa",
-      "round": 5,
-      "block": 412791778,
-      "ts": 1794087151000,
-      "postId": 9635
-    },
-    {
-      "producer": "eosusa",
-      "round": 6,
-      "block": 412792017,
-      "ts": 1794087276500,
-      "postId": 9636
-    },
-    {
-      "producer": "eosusa",
-      "round": 7,
-      "block": 412792258,
-      "ts": 1794087403000,
-      "postId": 9637
-    },
-    {
-      "producer": "eosusa",
-      "round": 8,
-      "block": 412792497,
-      "ts": 1794087528500,
-      "postId": 9638
-    },
-    {
-      "producer": "eosusa",
-      "round": 9,
-      "block": 412792739,
-      "ts": 1794087655500,
-      "postId": 9640
-    },
     {
       "producer": "alvosec",
       "round": 1,
