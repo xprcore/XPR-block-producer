@@ -3,8 +3,8 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1794054498000,
-  "newestTs": 1796560188500,
-  "pages": 29,
+  "newestTs": 1796588287500,
+  "pages": 30,
   "events": [
     {
       "producer": "cerebroai",
@@ -3232,6 +3232,76 @@
       "block": 417732125,
       "ts": 1796560188500,
       "postId": 10194
+    },
+    {
+      "producer": "protonind",
+      "round": 1,
+      "block": 417786241,
+      "ts": 1796587255500,
+      "postId": 10196
+    },
+    {
+      "producer": "saltant",
+      "round": 1,
+      "block": 417786278,
+      "ts": 1796587280000,
+      "postId": 10197
+    },
+    {
+      "producer": "saltant",
+      "round": 2,
+      "block": 417786517,
+      "ts": 1796587405500,
+      "postId": 10199
+    },
+    {
+      "producer": "saltant",
+      "round": 3,
+      "block": 417786755,
+      "ts": 1796587530500,
+      "postId": 10200
+    },
+    {
+      "producer": "saltant",
+      "round": 4,
+      "block": 417786997,
+      "ts": 1796587657500,
+      "postId": 10201
+    },
+    {
+      "producer": "saltant",
+      "round": 5,
+      "block": 417787236,
+      "ts": 1796587783000,
+      "postId": 10202
+    },
+    {
+      "producer": "saltant",
+      "round": 6,
+      "block": 417787474,
+      "ts": 1796587908000,
+      "postId": 10203
+    },
+    {
+      "producer": "saltant",
+      "round": 7,
+      "block": 417787717,
+      "ts": 1796588035500,
+      "postId": 10204
+    },
+    {
+      "producer": "saltant",
+      "round": 8,
+      "block": 417787955,
+      "ts": 1796588160500,
+      "postId": 10205
+    },
+    {
+      "producer": "saltant",
+      "round": 9,
+      "block": 417788197,
+      "ts": 1796588287500,
+      "postId": 10206
     }
   ]
 }
