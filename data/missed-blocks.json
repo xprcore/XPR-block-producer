@@ -2,59 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1794317571000,
+  "oldestTs": 1794406818000,
   "newestTs": 1796882665000,
-  "pages": 27,
+  "pages": 26,
   "events": [
-    {
-      "producer": "brotonbp",
-      "round": 1,
-      "block": 413251479,
-      "ts": 1794317571000,
-      "postId": 9739
-    },
-    {
-      "producer": "bloxprod",
-      "round": 1,
-      "block": 413256990,
-      "ts": 1794320336000,
-      "postId": 9741
-    },
-    {
-      "producer": "protonmadrid",
-      "round": 1,
-      "block": 413257121,
-      "ts": 1794320401500,
-      "postId": 9742
-    },
-    {
-      "producer": "storexbp",
-      "round": 1,
-      "block": 413266513,
-      "ts": 1794325109500,
-      "postId": 9745
-    },
-    {
-      "producer": "snipverse",
-      "round": 1,
-      "block": 413266991,
-      "ts": 1794325348500,
-      "postId": 9747
-    },
-    {
-      "producer": "snipverse",
-      "round": 2,
-      "block": 413267262,
-      "ts": 1794325484500,
-      "postId": 9748
-    },
-    {
-      "producer": "protonnz",
-      "round": 1,
-      "block": 413267918,
-      "ts": 1794325825000,
-      "postId": 9750
-    },
     {
       "producer": "eosusa",
       "round": 1,
