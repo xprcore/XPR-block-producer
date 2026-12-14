@@ -2,94 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1794636085500,
+  "oldestTs": 1794687570000,
   "newestTs": 1797057931000,
-  "pages": 31,
+  "pages": 30,
   "events": [
-    {
-      "producer": "blocksforge",
-      "round": 1,
-      "block": 413888402,
-      "ts": 1794636085500,
-      "postId": 9758
-    },
-    {
-      "producer": "blocksforge",
-      "round": 2,
-      "block": 413888643,
-      "ts": 1794636212000,
-      "postId": 9759
-    },
-    {
-      "producer": "blocksforge",
-      "round": 3,
-      "block": 413888883,
-      "ts": 1794636338000,
-      "postId": 9760
-    },
-    {
-      "producer": "blocksforge",
-      "round": 4,
-      "block": 413889123,
-      "ts": 1794636464000,
-      "postId": 9761
-    },
-    {
-      "producer": "blocksforge",
-      "round": 5,
-      "block": 413889363,
-      "ts": 1794636590000,
-      "postId": 9762
-    },
-    {
-      "producer": "blocksforge",
-      "round": 6,
-      "block": 413889603,
-      "ts": 1794636716000,
-      "postId": 9763
-    },
-    {
-      "producer": "blocksforge",
-      "round": 7,
-      "block": 413889843,
-      "ts": 1794636842000,
-      "postId": 9764
-    },
-    {
-      "producer": "blocksforge",
-      "round": 8,
-      "block": 413890083,
-      "ts": 1794636968000,
-      "postId": 9766
-    },
-    {
-      "producer": "storexbp",
-      "round": 1,
-      "block": 413890275,
-      "ts": 1794637064000,
-      "postId": 9768
-    },
-    {
-      "producer": "madblocks",
-      "round": 1,
-      "block": 413927991,
-      "ts": 1794655928000,
-      "postId": 9772
-    },
-    {
-      "producer": "madblocks",
-      "round": 2,
-      "block": 413928231,
-      "ts": 1794656054000,
-      "postId": 9773
-    },
-    {
-      "producer": "xprdata",
-      "round": 1,
-      "block": 413959882,
-      "ts": 1794671879500,
-      "postId": 9775
-    },
     {
       "producer": "protonnz",
       "round": 1,
