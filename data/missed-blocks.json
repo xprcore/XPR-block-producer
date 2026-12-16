@@ -3,7 +3,7 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1794853429000,
-  "newestTs": 1797356256000,
+  "newestTs": 1797414283500,
   "pages": 30,
   "events": [
     {
@@ -3540,6 +3540,55 @@
       "block": 419322440,
       "ts": 1797356256000,
       "postId": 10369
+    },
+    {
+      "producer": "catsvote",
+      "round": 1,
+      "block": 419436958,
+      "ts": 1797413526000,
+      "postId": 10371
+    },
+    {
+      "producer": "catsvote",
+      "round": 2,
+      "block": 419437200,
+      "ts": 1797413653000,
+      "postId": 10372
+    },
+    {
+      "producer": "catsvote",
+      "round": 3,
+      "block": 419437439,
+      "ts": 1797413778500,
+      "postId": 10373
+    },
+    {
+      "producer": "catsvote",
+      "round": 4,
+      "block": 419437678,
+      "ts": 1797413904000,
+      "postId": 10374
+    },
+    {
+      "producer": "catsvote",
+      "round": 5,
+      "block": 419437920,
+      "ts": 1797414031000,
+      "postId": 10375
+    },
+    {
+      "producer": "catsvote",
+      "round": 6,
+      "block": 419438159,
+      "ts": 1797414156500,
+      "postId": 10376
+    },
+    {
+      "producer": "catsvote",
+      "round": 7,
+      "block": 419438401,
+      "ts": 1797414283500,
+      "postId": 10378
     }
   ]
 }
