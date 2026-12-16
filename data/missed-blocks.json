@@ -2,17 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1794853429000,
+  "oldestTs": 1795299300500,
   "newestTs": 1797414283500,
   "pages": 30,
   "events": [
-    {
-      "producer": "alvosec",
-      "round": 1,
-      "block": 414322936,
-      "ts": 1794853429000,
-      "postId": 9785
-    },
     {
       "producer": "protonnz",
       "round": 1,
