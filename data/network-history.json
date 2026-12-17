@@ -2702,6 +2702,42 @@
         "cafe",
         "cafe"
       ]
+    },
+    {
+      "ts": 1797502558049,
+      "block": 419614946,
+      "producer": "totalproton",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 52.94736842105263,
+      "utilization": 2.20794677734375,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 25.15,
+      "finality": 164.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "storexbp",
+        "snipverse",
+        "snipverse",
+        "snipverse"
+      ]
     }
   ]
 }
