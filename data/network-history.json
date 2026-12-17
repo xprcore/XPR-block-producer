@@ -2738,6 +2738,42 @@
         "cryptolions",
         "cryptolions"
       ]
+    },
+    {
+      "ts": 1797551766546,
+      "block": 419713361,
+      "producer": "eosamsterdam",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 47.68421052631579,
+      "utilization": 3.57513427734375,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 22.65,
+      "finality": 168,
+      "validatorCounts": {},
+      "activeProducers": [
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions"
+      ]
     }
   ]
 }
