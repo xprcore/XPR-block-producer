@@ -2810,6 +2810,42 @@
         "saltant",
         "protonuk"
       ]
+    },
+    {
+      "ts": 1797637856325,
+      "block": 419885526,
+      "producer": "protonuk",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 71.15789473684211,
+      "utilization": 0.045013427734375,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 33.8,
+      "finality": 163,
+      "validatorCounts": {},
+      "activeProducers": [
+        "protonuk",
+        "protonuk",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonnz",
+        "protonmadrid",
+        "protonmadrid",
+        "protonmadrid",
+        "protonmadrid",
+        "protonmadrid",
+        "protonmadrid"
+      ]
     }
   ]
 }
