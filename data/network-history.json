@@ -2774,6 +2774,42 @@
         "cryptolions",
         "cryptolions"
       ]
+    },
+    {
+      "ts": 1797588553271,
+      "block": 419786933,
+      "producer": "cryptolions",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 66.52631578947368,
+      "utilization": 0.2105712890625,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 31.6,
+      "finality": 168,
+      "validatorCounts": {},
+      "activeProducers": [
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra"
+      ]
     }
   ]
 }
