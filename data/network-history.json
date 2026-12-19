@@ -2846,6 +2846,42 @@
         "cerebroai",
         "cerebroai"
       ]
+    },
+    {
+      "ts": 1797691097751,
+      "block": 419992009,
+      "producer": "cafe",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 57.578947368421055,
+      "utilization": 0.447845458984375,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 27.35,
+      "finality": 166.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp"
+      ]
     }
   ]
 }
