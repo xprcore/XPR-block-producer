@@ -2882,6 +2882,42 @@
         "xprdata",
         "xprdata"
       ]
+    },
+    {
+      "ts": 1797716695806,
+      "block": 420043204,
+      "producer": "cryptolions",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 49.89473684210526,
+      "utilization": 3.093719482421875,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 23.7,
+      "finality": 168,
+      "validatorCounts": {},
+      "activeProducers": [
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra"
+      ]
     }
   ]
 }
