@@ -2954,6 +2954,42 @@
         "bloxprod",
         "bloxprod"
       ]
+    },
+    {
+      "ts": 1797795440730,
+      "block": 420200695,
+      "producer": "cryptolions",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 49.473684210526315,
+      "utilization": 0.2471923828125,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 23.5,
+      "finality": 163.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai"
+      ]
     }
   ]
 }
