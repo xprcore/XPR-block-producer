@@ -2,17 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1795299300500,
-  "newestTs": 1797658920000,
+  "oldestTs": 1795507938000,
+  "newestTs": 1797895279000,
   "pages": 30,
   "events": [
-    {
-      "producer": "protonnz",
-      "round": 1,
-      "block": 415214666,
-      "ts": 1795299300500,
-      "postId": 9787
-    },
     {
       "producer": "madblocks",
       "round": 1,
@@ -3596,6 +3589,13 @@
       "block": 419927657,
       "ts": 1797658920000,
       "postId": 10382
+    },
+    {
+      "producer": "protonuk",
+      "round": 1,
+      "block": 420400363,
+      "ts": 1797895279000,
+      "postId": 10384
     }
   ]
 }
