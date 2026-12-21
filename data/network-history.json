@@ -2990,6 +2990,42 @@
         "snipverse",
         "snipverse"
       ]
+    },
+    {
+      "ts": 1797816998636,
+      "block": 420243810,
+      "producer": "eosusa",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 40.8421052631579,
+      "utilization": 4.7515869140625,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 19.4,
+      "finality": 163,
+      "validatorCounts": {},
+      "activeProducers": [
+        "eosusa",
+        "eosusa",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions"
+      ]
     }
   ]
 }
