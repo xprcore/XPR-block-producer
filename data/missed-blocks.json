@@ -3,7 +3,7 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1795507938000,
-  "newestTs": 1797919861000,
+  "newestTs": 1797951145000,
   "pages": 31,
   "events": [
     {
@@ -3603,6 +3603,13 @@
       "block": 420449527,
       "ts": 1797919861000,
       "postId": 10388
+    },
+    {
+      "producer": "blocksforge",
+      "round": 1,
+      "block": 420512095,
+      "ts": 1797951145000,
+      "postId": 10390
     }
   ]
 }
