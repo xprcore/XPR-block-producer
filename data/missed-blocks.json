@@ -3,8 +3,8 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1795507938000,
-  "newestTs": 1797895279000,
-  "pages": 30,
+  "newestTs": 1797919861000,
+  "pages": 31,
   "events": [
     {
       "producer": "madblocks",
@@ -3596,6 +3596,13 @@
       "block": 420400363,
       "ts": 1797895279000,
       "postId": 10384
+    },
+    {
+      "producer": "totalproton",
+      "round": 1,
+      "block": 420449527,
+      "ts": 1797919861000,
+      "postId": 10388
     }
   ]
 }
