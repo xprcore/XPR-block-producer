@@ -3,7 +3,7 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1795507938000,
-  "newestTs": 1797951145000,
+  "newestTs": 1797979334000,
   "pages": 31,
   "events": [
     {
@@ -3610,6 +3610,20 @@
       "block": 420512095,
       "ts": 1797951145000,
       "postId": 10390
+    },
+    {
+      "producer": "chaininfra",
+      "round": 1,
+      "block": 420544914,
+      "ts": 1797967560500,
+      "postId": 10392
+    },
+    {
+      "producer": "saltant",
+      "round": 1,
+      "block": 420568461,
+      "ts": 1797979334000,
+      "postId": 10394
     }
   ]
 }
