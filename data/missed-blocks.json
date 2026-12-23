@@ -3,7 +3,7 @@
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
   "oldestTs": 1795507938000,
-  "newestTs": 1797979334000,
+  "newestTs": 1798006675500,
   "pages": 31,
   "events": [
     {
@@ -3624,6 +3624,20 @@
       "block": 420568461,
       "ts": 1797979334000,
       "postId": 10394
+    },
+    {
+      "producer": "protonuk",
+      "round": 1,
+      "block": 420620862,
+      "ts": 1798005534500,
+      "postId": 10396
+    },
+    {
+      "producer": "snipverse",
+      "round": 1,
+      "block": 420623144,
+      "ts": 1798006675500,
+      "postId": 10400
     }
   ]
 }

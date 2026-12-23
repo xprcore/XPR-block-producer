@@ -2990,6 +2990,42 @@
         "snipverse",
         "snipverse"
       ]
+    },
+    {
+      "ts": 1798021720183,
+      "block": 420653231,
+      "producer": "cafe",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 42.21052631578947,
+      "utilization": 0.141143798828125,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 20.05,
+      "finality": 165.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "brotonbp",
+        "bloxprod"
+      ]
     }
   ]
 }
