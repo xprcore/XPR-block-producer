@@ -3026,6 +3026,42 @@
         "madblocks",
         "madblocks"
       ]
+    },
+    {
+      "ts": 1798063528209,
+      "block": 420736846,
+      "producer": "alvosec",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 50.73684210526316,
+      "utilization": 0.59051513671875,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 24.1,
+      "finality": 165,
+      "validatorCounts": {},
+      "activeProducers": [
+        "alvosec",
+        "alvosec",
+        "alvosec",
+        "alvosec",
+        "alvosec",
+        "alvosec",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "totalproton",
+        "totalproton"
+      ]
     }
   ]
 }
