@@ -2,17 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1795507938000,
-  "newestTs": 1798006675500,
-  "pages": 31,
+  "oldestTs": 1795512721000,
+  "newestTs": 1798095414000,
+  "pages": 32,
   "events": [
-    {
-      "producer": "madblocks",
-      "round": 1,
-      "block": 415631926,
-      "ts": 1795507938000,
-      "postId": 9789
-    },
     {
       "producer": "eosusa",
       "round": 1,
@@ -3638,6 +3631,83 @@
       "block": 420623144,
       "ts": 1798006675500,
       "postId": 10400
+    },
+    {
+      "producer": "saltant",
+      "round": 1,
+      "block": 420777859,
+      "ts": 1798084039000,
+      "postId": 10404
+    },
+    {
+      "producer": "blocksforge",
+      "round": 1,
+      "block": 420798332,
+      "ts": 1798094281500,
+      "postId": 10406
+    },
+    {
+      "producer": "blocksforge",
+      "round": 2,
+      "block": 420798569,
+      "ts": 1798094407000,
+      "postId": 10407
+    },
+    {
+      "producer": "blocksforge",
+      "round": 3,
+      "block": 420798808,
+      "ts": 1798094532500,
+      "postId": 10408
+    },
+    {
+      "producer": "blocksforge",
+      "round": 4,
+      "block": 420799048,
+      "ts": 1798094658500,
+      "postId": 10409
+    },
+    {
+      "producer": "blocksforge",
+      "round": 5,
+      "block": 420799287,
+      "ts": 1798094784000,
+      "postId": 10410
+    },
+    {
+      "producer": "blocksforge",
+      "round": 6,
+      "block": 420799527,
+      "ts": 1798094910000,
+      "postId": 10411
+    },
+    {
+      "producer": "blocksforge",
+      "round": 7,
+      "block": 420799768,
+      "ts": 1798095036500,
+      "postId": 10412
+    },
+    {
+      "producer": "blocksforge",
+      "round": 8,
+      "block": 420800008,
+      "ts": 1798095162500,
+      "postId": 10413
+    },
+    {
+      "producer": "blocksforge",
+      "round": 9,
+      "block": 420800247,
+      "ts": 1798095288000,
+      "postId": 10414
+    },
+    {
+      "producer": "blocksforge",
+      "round": 10,
+      "block": 420800487,
+      "ts": 1798095414000,
+      "postId": 10415
     }
   ]
 }
