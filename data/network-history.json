@@ -3170,6 +3170,42 @@
         "cryptolions",
         "cryptolions"
       ]
+    },
+    {
+      "ts": 1798292632612,
+      "block": 421194901,
+      "producer": "cerebroai",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 72.73684210526316,
+      "utilization": 2.99224853515625,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 34.55,
+      "finality": 165,
+      "validatorCounts": {},
+      "activeProducers": [
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "cafe",
+        "cafe"
+      ]
     }
   ]
 }
