@@ -3242,6 +3242,42 @@
         "xprdata",
         "xprdata"
       ]
+    },
+    {
+      "ts": 1798398785154,
+      "block": 421407206,
+      "producer": "saltant",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 66,
+      "utilization": 0.4974365234375,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 31.35,
+      "finality": 166.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "saltant",
+        "saltant",
+        "saltant",
+        "saltant",
+        "saltant",
+        "saltant",
+        "saltant",
+        "saltant",
+        "saltant",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk",
+        "protonuk"
+      ]
     }
   ]
 }
