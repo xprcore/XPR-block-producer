@@ -3278,6 +3278,42 @@
         "protonuk",
         "protonuk"
       ]
+    },
+    {
+      "ts": 1798588992806,
+      "block": 421787595,
+      "producer": "chaininfra",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 19.57894736842105,
+      "utilization": 0.0274658203125,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 9.3,
+      "finality": 167.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "chaininfra",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai",
+        "cerebroai"
+      ]
     }
   ]
 }
