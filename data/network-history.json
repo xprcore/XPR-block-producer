@@ -3314,6 +3314,42 @@
         "blocksforge",
         "blocksforge"
       ]
+    },
+    {
+      "ts": 1798662968584,
+      "block": 421935543,
+      "producer": "eosusa",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 52.94736842105263,
+      "utilization": 0.2471923828125,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 25.15,
+      "finality": 163.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "eosusa",
+        "eosusa",
+        "eosusa",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "eosamsterdam",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions",
+        "cryptolions"
+      ]
     }
   ]
 }
