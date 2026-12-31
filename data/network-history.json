@@ -3350,6 +3350,42 @@
         "cryptolions",
         "cryptolions"
       ]
+    },
+    {
+      "ts": 1798704016523,
+      "block": 422017623,
+      "producer": "catsvote",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 82.52631578947368,
+      "utilization": 0.03662109375,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 39.2,
+      "finality": 165.5,
+      "validatorCounts": {},
+      "activeProducers": [
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "catsvote",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "cafe",
+        "brotonbp"
+      ]
     }
   ]
 }

@@ -2,17 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1796109505000,
+  "oldestTs": 1796117136500,
   "newestTs": 1798122488000,
   "pages": 29,
   "events": [
-    {
-      "producer": "totalproton",
-      "round": 1,
-      "block": 416834456,
-      "ts": 1796109505000,
-      "postId": 9861
-    },
     {
       "producer": "eosusa",
       "round": 1,
