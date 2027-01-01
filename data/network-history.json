@@ -3422,6 +3422,42 @@
         "protonnz",
         "protonnz"
       ]
+    },
+    {
+      "ts": 1798769879650,
+      "block": 422149283,
+      "producer": "xprdata",
+      "blockTime": 0.5,
+      "currentBlockTime": 0.5,
+      "tps": 60.94736842105263,
+      "utilization": 0.537109375,
+      "successRate": 100,
+      "failureRate": 0,
+      "txPerBlock": 28.95,
+      "finality": 167,
+      "validatorCounts": {},
+      "activeProducers": [
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "xprdata",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton",
+        "totalproton"
+      ]
     }
   ]
 }
