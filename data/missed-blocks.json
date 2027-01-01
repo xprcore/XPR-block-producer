@@ -2,31 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1796243772500,
+  "oldestTs": 1796292409000,
   "newestTs": 1798792581500,
   "pages": 25,
   "events": [
-    {
-      "producer": "madblocks",
-      "round": 1,
-      "block": 417102110,
-      "ts": 1796243772500,
-      "postId": 9938
-    },
-    {
-      "producer": "madblocks",
-      "round": 2,
-      "block": 417102351,
-      "ts": 1796243899000,
-      "postId": 9939
-    },
-    {
-      "producer": "madblocks",
-      "round": 3,
-      "block": 417102591,
-      "ts": 1796244025000,
-      "postId": 9940
-    },
     {
       "producer": "eosusa",
       "round": 1,
