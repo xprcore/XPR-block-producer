@@ -2,24 +2,10 @@
   "version": 1,
   "source": "https://t.me/proton_mainnet_reliability",
   "coverageOk": false,
-  "oldestTs": 1796292409000,
+  "oldestTs": 1796369113500,
   "newestTs": 1798792581500,
   "pages": 25,
   "events": [
-    {
-      "producer": "eosusa",
-      "round": 1,
-      "block": 417199344,
-      "ts": 1796292409000,
-      "postId": 9944
-    },
-    {
-      "producer": "eosusa",
-      "round": 1,
-      "block": 417199835,
-      "ts": 1796292660500,
-      "postId": 9946
-    },
     {
       "producer": "catsvote",
       "round": 1,
